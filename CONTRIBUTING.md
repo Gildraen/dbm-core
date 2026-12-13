@@ -22,25 +22,6 @@ By participating in this project, you agree to abide by our code of conduct:
 
 ### Development Setup
 
-#### Task commands
-
-With Go Task 3.53.1 or later and the project dependencies installed, run
-`task validate` to lint, test, and build. The individual commands are
-`task lint`, `task test`, and `task build`.
-
-The Taskfile includes the versioned
-[DX tools](https://github.com/Gildraen/dx-tools). Allow its remote host before
-running Task:
-
-```bash
-export TASK_REMOTE_TRUSTED_HOSTS=github.com
-task --list
-```
-
-The shared `task dx:doctor` checks the tools directory, and
-`task dx:mcp:github` runs the GitHub MCP launcher when `dx-mcp` and Docker are
-available. These tools are optional for the project validation commands.
-
 1. **Fork the repository**
 
    ```bash
@@ -88,6 +69,25 @@ available. These tools are optional for the project validation commands.
    - Use the PR template
    - Provide clear description of changes
    - Link related issues
+
+### Task commands
+
+With Go Task 3.53.1 or later and the project dependencies installed, run
+`task validate` to lint, test, and build. The individual commands are
+`task lint`, `task test`, and `task build`.
+
+The Taskfile includes the versioned
+[DX tools](https://github.com/Gildraen/dx-tools). Allow its remote host before
+running Task:
+
+```bash
+export TASK_REMOTE_TRUSTED_HOSTS=github.com
+task --list
+```
+
+The shared `task dx:doctor` checks the tools directory, and
+`task dx:mcp:github` runs the GitHub MCP launcher when `dx-mcp` and Docker are
+available. These tools are optional for the project validation commands.
 
 ## 📝 Coding Standards
 
