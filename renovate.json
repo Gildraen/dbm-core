@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>Gildraen/renovate-config#1.2.1"],
+  "packageRules": [
+    {
+      "description": "Keep dependency updates for manual review.",
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": false
+    }
+  ]
+}

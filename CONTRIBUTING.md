@@ -72,6 +72,11 @@ By participating in this project, you agree to abide by our code of conduct:
 
 ## 📝 Coding Standards
 
+Dependency updates use the shared
+[Renovate preset](https://github.com/Gildraen/renovate-config). Patch and minor
+updates are configured for manual review rather than automatic merging.
+Renovate must be installed on the repository for this configuration to run.
+
 ### Architecture Principles
 
 Follow **Clean Architecture** patterns:
