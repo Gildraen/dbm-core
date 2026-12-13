@@ -36,6 +36,7 @@ coverage/
 # IDE files
 .vscode/
 .idea/
+.devcontainer/.gh/
 *.swp
 *.swo
 *~
