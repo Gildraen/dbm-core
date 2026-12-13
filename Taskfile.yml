@@ -1,0 +1,32 @@
+version: '3'
+
+includes:
+  dx: https://github.com/Gildraen/dx-tools/raw/340e66482239419544ed405079bce4e8395dbc6e/taskfiles/base.yml # 0.2.0
+
+tasks:
+  default:
+    desc: List available tasks.
+    cmds:
+      - task --list
+
+  lint:
+    desc: Check the project with ESLint.
+    cmds:
+      - yarn lint:check
+
+  test:
+    desc: Run the project tests.
+    cmds:
+      - yarn test
+
+  build:
+    desc: Build the project.
+    cmds:
+      - yarn build
+
+  validate:
+    desc: Run the project lint, tests and build.
+    cmds:
+      - task: lint
+      - task: test
+      - task: build
