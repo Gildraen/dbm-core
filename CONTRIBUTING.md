@@ -28,7 +28,14 @@ By participating in this project, you agree to abide by our code of conduct:
    # Fork on GitHub, then clone your fork
    git clone https://github.com/YOUR_USERNAME/discord-bot-modules-core.git
    cd discord-bot-modules-core
+   git submodule update --init --recursive
    ```
+
+   The pinned [DX agents](https://github.com/Gildraen/dx-agents) provide shared
+   instructions, agents, and skills. See [AGENTS.md](AGENTS.md) for the
+   bootstrap. The Dev Container initializes the submodule and configures
+   `DX_AGENTS_HOME` for editor sessions; other clients must set it themselves.
+   VS Code discovery settings depend on the client version.
 
 2. **Install dependencies**
 

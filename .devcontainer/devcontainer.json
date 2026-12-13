@@ -13,6 +13,10 @@
         },
         "ghcr.io/devcontainers/features/github-cli:1": {}
     },
+    "initializeCommand": "git submodule update --init --recursive",
+    "remoteEnv": {
+        "DX_AGENTS_HOME": "${containerWorkspaceFolder}/.devcontainer/components/agents"
+    },
     "customizations": {
         "vscode": {
             "extensions": [
@@ -24,6 +28,14 @@
                 "ms-vscode.vscode-eslint"
             ],
             "settings": {
+                "chat.agentFilesLocations": {
+                    ".agents/agents": true,
+                    ".devcontainer/components/agents/agents": true
+                },
+                "chat.agentSkillsLocations": {
+                    ".agents/skills": true,
+                    ".devcontainer/components/agents/skills": true
+                },
                 "terminal.integrated.shell.linux": "/bin/bash",
                 "typescript.preferences.importModuleSpecifier": "non-relative",
                 "typescript.preferences.importModuleSpecifierEnding": "js",
