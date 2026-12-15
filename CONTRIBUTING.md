@@ -22,6 +22,19 @@ By participating in this project, you agree to abide by our code of conduct:
 
 ### Development Setup
 
+#### Dev Container
+
+The Dev Container uses the shared
+[Gildraen developer setup](https://github.com/Gildraen/dx-dev-feature) to
+provide Go Task, `dx-mcp`, and the shared agent and tool resources. It retains
+this project's Node.js and Yarn configuration. Rebuild the container after
+changing its configuration; building it requires access to GHCR and GitHub.
+GitHub CLI authentication is stored locally in `.devcontainer/.gh/` and must
+not be committed. Running the GitHub MCP server with `dx-mcp github` also
+requires access to Docker.
+
+#### Local Setup
+
 1. **Fork the repository**
 
    ```bash
