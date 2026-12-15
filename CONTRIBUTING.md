@@ -111,6 +111,11 @@ available. These tools are optional for the project validation commands.
 
 ## 📝 Coding Standards
 
+Dependency updates use the shared
+[Renovate preset](https://github.com/Gildraen/renovate-config). Patch and minor
+updates are configured for manual review rather than automatic merging.
+Renovate must be installed on the repository for this configuration to run.
+
 ### Architecture Principles
 
 Follow **Clean Architecture** patterns:
