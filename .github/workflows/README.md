@@ -4,6 +4,14 @@ This repository now uses a modular approach to releases with focused, reusable w
 
 ## 🔧 Workflows
 
+### Documentation maintenance
+
+`maintenance.yml` calls the shared
+[maintenance workflow](https://github.com/Gildraen/ci-workflows) to check links
+in the README and contributing guide on pull requests, pushes to `main`, or
+manual dispatch. The existing CI continues to lint, test, and build. The
+remaining documentation is excluded until its existing broken links are fixed.
+
 ### 1. `reusable-release.yml` - Core Release Logic
 
 **Type**: Reusable workflow
